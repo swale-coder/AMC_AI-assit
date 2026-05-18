@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shehzad Khan Pathan – Corporator Danilimda | Official AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-flag">🇮🇳</span>
+      <span>Indian National Congress · Gujarat Pradesh</span>
+      <span class="topbar-sep">|</span>
+      <span>Danilimda Ward · Ahmedabad Municipal Corporation</span>
+      <span class="topbar-right">Corporator since 2019 · Serving the People</span>
+    </div>
+  </div>
+
+  <!-- TRICOLOR STRIP -->
+  <div class="tricolor">
+    <div class="tc-saffron"></div>
+    <div class="tc-white"><div class="ashoka-wheel">☸</div></div>
+    <div class="tc-green"></div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+
+      <!-- LEFT: Photo + Name -->
+      <div class="hero-left">
+        <div class="photo-frame">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Shehzad_Khan_Pathan.jpg/220px-Shehzad_Khan_Pathan.jpg"
+            alt="Shehzad Khan Pathan"
+            class="mla-photo"
+            onerror="this.style.display='none';document.getElementById('photo-fallback').style.display='flex';"
+          />
+          <div class="photo-fallback" id="photo-fallback">SK</div>
+          <div class="photo-badge">✊ INC</div>
+        </div>
+        <div class="hero-text">
+          <div class="hero-gujarati">શેહઝાદ ખાન પઠાણ</div>
+          <div class="hero-name">Shehzad Khan Pathan</div>
+          <div class="hero-role">
+            <i class="ti ti-map-pin"></i>
+            Corporator · Danilimda Ward · Ahmedabad
+          </div>
+          <div class="hero-tags">
+            <span class="tag tag-inc">Indian National Congress</span>
+            <span class="tag tag-win">Leader of Opposition · AMC</span>
+            <span class="tag tag-youth">Nat. Secy · Youth Congress</span>
+            <span class="tag tag-young">Youngest Corporator · Age 21</span>
+          </div>
+          <div class="hero-contact">
+            <a href="https://wa.me/917016440487?text=Namaskar%20Shehzadbhai%2C%20I%20want%20to%20book%20an%20appointment." class="hc-btn hc-wa" target="_blank">
+              <i class="ti ti-brand-whatsapp"></i> WhatsApp
+            </a>
+            <a href="https://www.instagram.com/shehzadkpathan" target="_blank" class="hc-btn">
+              <i class="ti ti-brand-instagram"></i> @shehzadkpathan
+            </a>
+            <a href="tel:7016440487" class="hc-btn">
+              <i class="ti ti-phone"></i> 70164 40487
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Stats -->
+      <div class="hero-right">
+        <div class="stat-card">
+          <div class="stat-icon">🗳️</div>
+          <div class="stat-n">2019</div>
+          <div class="stat-l">First Elected</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">👥</div>
+          <div class="stat-n">208K+</div>
+          <div class="stat-l">Instagram Followers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⚖️</div>
+          <div class="stat-n">AMC</div>
+          <div class="stat-l">Opp. Leader</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">✊</div>
+          <div class="stat-n">21</div>
+          <div class="stat-l">Youngest Elected</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- QUICK TOPICS -->
+  <div class="topics-bar">
+    <div class="topics-inner">
+      <button class="topic" onclick="quickTopic('Book an appointment with Shehzad Khan Pathan')">
+        <i class="ti ti-calendar-event"></i><span>Appointment</span>
+      </button>
+      <button class="topic" onclick="quickTopic('AMC complaint and services Danilimda')">
+        <i class="ti ti-building-community"></i><span>AMC Services</span>
+      </button>
+      <button class="topic" onclick="quickTopic('About Shehzad Khan Pathan')">
+        <i class="ti ti-user-circle"></i><span>About Him</span>
+      </button>
+      <button class="topic" onclick="quickTopic('Government schemes and welfare programs')">
+        <i class="ti ti-star"></i><span>Gov. Schemes</span>
+      </button>
+      <button class="topic" onclick="quickTopic('Development work in Danilimda ward')">
+        <i class="ti ti-tool"></i><span>Dev. Work</span>
+      </button>
+      <button class="topic" onclick="quickTopic('Contact office WhatsApp')">
+        <i class="ti ti-phone"></i><span>Contact</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN LAYOUT -->
+  <div class="main-layout">
+
+    <!-- CHAT SECTION -->
+    <div class="chat-section">
+      <div class="chat-wrap">
+        <div class="chat-header">
+          <div class="ch-photo-wrap">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Shehzad_Khan_Pathan.jpg/220px-Shehzad_Khan_Pathan.jpg"
+              alt="SK"
+              class="ch-photo"
+              onerror="this.style.display='none';document.getElementById('ch-fallback').style.display='flex';"
+            />
+            <div class="ch-fallback" id="ch-fallback">SK</div>
+            <div class="ch-online"></div>
+          </div>
+          <div class="ch-info">
+            <div class="ch-name">Shehzad Khan Pathan · Official AI Assistant</div>
+            <div class="ch-sub">Online · Replies instantly in English, Gujarati &amp; Urdu</div>
+          </div>
+          <div class="ch-badge">
+            <span>✊ INC Gujarat</span>
+          </div>
+        </div>
+
+        <div class="messages" id="msgs"></div>
+
+        <div class="chat-footer">
+          <div class="input-wrap">
+            <input type="text" id="inp" placeholder="અહીં લખો · Type in English, Gujarati or Urdu..."/>
+            <button class="send-btn" onclick="handleSend()" aria-label="Send">
+              <i class="ti ti-send"></i>
+            </button>
+          </div>
+          <div class="footer-note">
+            <i class="ti ti-brand-whatsapp" style="color:#25d366;"></i>
+            For urgent queries — WhatsApp directly: <strong>70164 40487</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-user"></i> Quick Profile</div>
+        <div class="side-rows">
+          <div class="side-row"><span class="sl">Party</span><span class="sv">Indian National Congress</span></div>
+          <div class="side-row"><span class="sl">Ward</span><span class="sv">Danilimda, Ahmedabad</span></div>
+          <div class="side-row"><span class="sl">Position</span><span class="sv">AMC Leader of Opposition</span></div>
+          <div class="side-row"><span class="sl">National Role</span><span class="sv">Secy, Indian Youth Congress</span></div>
+          <div class="side-row"><span class="sl">Since</span><span class="sv">January 2019</span></div>
+          <div class="side-row"><span class="sl">WhatsApp</span><span class="sv"><a href="https://wa.me/917016440487">70164 40487</a></span></div>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-trophy"></i> AMC Election Track</div>
+        <div class="election-track">
+          <div class="et-row"><span class="et-yr">2021</span><span class="et-con">Danilimda</span><span class="et-res won">Won ✓</span></div>
+          <div class="et-row"><span class="et-yr">2019</span><span class="et-con">Danilimda</span><span class="et-res won">Won ✓</span></div>
+        </div>
+        <div class="election-note">First elected at age 21 — youngest Corporator in AMC history</div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-link"></i> Social Media</div>
+        <a href="https://www.instagram.com/shehzadkpathan" target="_blank" class="social-btn ig">
+          <i class="ti ti-brand-instagram"></i> @shehzadkpathan · 208K
+        </a>
+        <a href="https://www.facebook.com/ShehzadkhanSunnyBaba/" target="_blank" class="social-btn fb">
+          <i class="ti ti-brand-facebook"></i> Facebook · 22K+ Likes
+        </a>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-brand-whatsapp" style="color:#25d366;"></i> Book via WhatsApp</div>
+        <a href="https://wa.me/917016440487?text=Namaskar%20Shehzadbhai%20%F0%9F%99%8F%0A%0AI%20want%20to%20book%20an%20appointment.%20My%20name%20is%20__%20and%20my%20purpose%20is%20__." target="_blank" class="wa-book-btn">
+          <i class="ti ti-brand-whatsapp"></i> Message on WhatsApp
+        </a>
+        <div class="wa-note">Tap to open WhatsApp with a pre-filled message</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PAGE FOOTER -->
+  <div class="page-footer">
+    <div class="pf-inner">
+      <span>✊ Official Digital Platform of Shehzad Khan Pathan, Corporator – Danilimda</span>
+      <span class="pf-sep">·</span>
+      <span>Indian National Congress · Gujarat</span>
+      <span class="pf-sep">·</span>
+      <span>Serving since 2019</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
